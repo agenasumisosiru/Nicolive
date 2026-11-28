@@ -1,9 +1,0 @@
-{
-  "name": "com.nicolive.lite",
-  "description": "NicoLive Lite Bridge",
-  "path": "C:\\nicolive\\host.bat",
-  "type": "stdio",
-  "allowed_origins": [
-    "chrome-extension://ここに拡張機能ID"
-  ]
-}
