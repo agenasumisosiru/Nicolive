@@ -4,6 +4,6 @@
   "path": "C:\\nicolive\\host.bat",
   "type": "stdio",
   "allowed_origins": [
-    "chrome-extension://hadcjklkbloglobdcapnnnaghgmedpjo/"
+    "chrome-extension://ここに拡張機能ID"
   ]
 }
